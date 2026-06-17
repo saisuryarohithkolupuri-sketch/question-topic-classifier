@@ -1,0 +1,59 @@
+{
+  "Technology": [
+    "computer",
+    "software",
+    "python",
+    "programming",
+    "artificial intelligence",
+    "database",
+    "network"
+  ],
+
+  "Science": [
+    "physics",
+    "chemistry",
+    "biology",
+    "atom",
+    "energy",
+    "scientist"
+  ],
+
+  "Mathematics": [
+    "equation",
+    "algebra",
+    "geometry",
+    "calculus",
+    "number"
+  ],
+
+  "Sports": [
+    "football",
+    "cricket",
+    "basketball",
+    "player",
+    "match"
+  ],
+
+  "History": [
+    "war",
+    "king",
+    "empire",
+    "ancient",
+    "history"
+  ],
+
+  "Politics": [
+    "government",
+    "minister",
+    "election",
+    "parliament"
+  ],
+
+  "Entertainment": [
+    "movie",
+    "actor",
+    "music",
+    "song",
+    "film"
+  ]
+}
